@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <style>
+            /* Reset default margins and paddings */
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+    
+            body {
+                font-family: Arial, sans-serif;
+            }
+    
+            /* Header styling */
+            header {
+                background-color: #2c3e50;
+                color: white;
+                padding: 15px 20px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+    
+            /* Logo / Event Title */
+            .logo {
+                font-size: 1.5rem;
+                font-weight: bold;
+            }
+    
+            /* Navigation menu */
+            nav ul {
+                list-style: none;
+                display: flex;
+                gap: 20px;
+            }
+    
+            nav ul li a {
+                color: white;
+                text-decoration: none;
+                font-size: 1rem;
+                transition: color 0.3s;
+            }
+    
+            nav ul li a:hover {
+                color: #f39c12;
+            }
+    
+            /* Hamburger menu (mobile) */
+            .menu-toggle {
+                display: none;
+                flex-direction: column;
+                cursor: pointer;
+            }
+    
+            .menu-toggle span {
+                background: white;
+                height: 3px;
+                width: 25px;
+                margin: 4px 0;
+            }
+    
+            /* Responsive styles */
+            @media (max-width: 768px) {
+                nav ul {
+                    display: none;
+                    flex-direction: column;
+                    background-color: #34495e;
+                    position: absolute;
+                    top: 60px;
+                    right: 0;
+                    width: 200px;
+                    padding: 10px;
+                }
+    
+                nav ul.show {
+                    display: flex;
+                }
+    
+                .menu-toggle {
+                    display: flex;
+                }
+            }
+        </style>
+    </head>
+    <body>
+    
+    <header>
+        <div class="logo">EventX</div>
+        <nav>
+            <ul id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#speakers">Speakers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    
+    <script>
+        // Toggle mobile menu
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+    
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+    </script>
+    <section>
+        <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Event Management</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f9f9f9;
+    }
+
+    .about-section {
+        display: flex;
+        flex-wrap: wrap; /* Makes it responsive */
+        align-items: center;
+        justify-content: center;
+        padding: 40px;
+        background-color: #fff;
+        max-width: 1200px;
+        margin: auto;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .about-image {
+        flex: 1 1 400px;
+        padding: 20px;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    .about-text {
+        flex: 1 1 400px;
+        padding: 20px;
+    }
+
+    .about-text h2 {
+        color: #ff6600;
+        margin-bottom: 15px;
+    }
+
+    .about-text p {
+        line-height: 1.6;
+        color: #333;
+    }
+
+    @media (max-width: 768px) {
+        .about-section {
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+<section class="about-section">
+    <div class="about-image">
+        <img src="https://media.gettyimages.com/id/2183861914/photo/hotel-manager-leading-a-group-of-employees-at-the-lobby.jpg?s=612x612&w=0&k=20&c=s3uzhUWjZOAKR4s1GqQDRshJvtAzul5cQKOMla7dugA=" width:100px; height:100px;>
+    </div>
+    <div class="about-text">
+        <h2>About Us</h2>
+        <p>
+            At <strong>Elite Events</strong>, we specialize in creating unforgettable experiences. 
+            From corporate conferences to grand weddings, our dedicated team ensures every detail 
+            is perfectly planned and executed. With years of expertise in event management, 
+            we bring creativity, precision, and passion to every project.
+        </p>
+        <p>
+            Our mission is simple — to turn your vision into reality while you enjoy the moment. 
+            We handle everything from venue selection, décor, entertainment, catering, and logistics, 
+            ensuring a seamless and stress-free experience.
+        </p>
+    </div>
+</section>
+<section>
+   
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+        }
+    
+        .card-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+    
+        .card {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            transition: transform 0.3s ease;
+        }
+    
+        .card:hover {
+            transform: translateY(-5px);
+        }
+    
+        .card img {
+            width: 40%;
+            height: 100%;
+            object-fit: cover;
+        }
+    
+        .card-content {
+            padding: 20px;
+            flex: 1;
+        }
+    
+        .card-content h3 {
+            margin-top: 0;
+            color: #333;
+        }
+    
+        .card-content p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+    
+        @media (max-width: 600px) {
+            .card {
+                flex-direction: column;
+            }
+            .card img {
+                width: 100%;
+                height: 200px;
+            }
+        }
+    </style>
+    </head>
+    <body>
+    
+    <section class="card-section">
+        <div class="card">
+            <img src="https://media.gettyimages.com/id/200537514-001/photo/hotel-staff-standing-in-foyer-portrait.jpg?s=612x612&w=0&k=20&c=wtIfzyaqYH4ApD-WTDOn4ZNvVNHRApQiMetTdinofcw=" width:100px; height:100px>
+            <div class="card-content">
+                <h3>Corporate Events</h3>
+                <p>We organize professional corporate events, conferences, and seminars with flawless execution and attention to detail.</p>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="https://www.bing.com/th/id/OIP.7n5TeWfQ1uBrc5ZQrwdvjgHaE7?w=193&h=135&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2" width:100px; height:100px;>"
+            <div class="card-content">
+                <h3>Wedding Planning</h3>
+                <p>From venue selection to decoration, we make your special day unforgettable with our expert wedding planning services.</p>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="https://media.gettyimages.com/id/1443317020/photo/business-people-at-banquet.jpg?s=612x612&w=0&k=20&c=VfcObx0zEsGCJHhdreKoaBWIDBnNQLizZ0qnfHlKFqo=" width:100px; height:100px;>
+            <div class="card-content">
+                <h3>Concerts & Shows</h3>
+                <p>We manage live concerts, stage shows, and entertainment events with top-notch sound, lighting, and coordination.</p>
+            </div>
+        </div>
+    <section>
+       
+        
+      
+             <section>
+                <title>Why Choose Us</title>
+                <style>
+                  /* Container for the horizontal layout */
+                  .why-choose-us {
+                    display: flex; /* horizontal layout */
+                    align-items: center; /* vertically center the content */
+                    justify-content: space-between; /* space between image and text */
+                    max-width: 800px; /* optional: limit container width */
+                    margin: 50px auto; /* center horizontally with space around */
+                    padding: 20px;
+                    gap: 20px; /* spacing between image and text */
+                    border: 1px solid #ccc; /* optional border for visual clarity */
+                    border-radius: 10px;
+                    background-color: #f9f9f9;
+                  }
+              
+                  /* Image styling */
+                  .why-choose-us img {
+                    width: 200px; /* fixed width or adjust as needed */
+                    height: auto;
+                    border-radius: 10px;
+                  }
+              
+                  /* Text styling */
+                  .why-choose-us .text-content {
+                    flex: 1; /* fill remaining space */
+                  }
+              
+                  .why-choose-us .text-content h2 {
+                    font-size: 28px;
+                    margin-bottom: 15px;
+                    color: #333;
+                  }
+              
+                  .why-choose-us .text-content p {
+                    font-size: 16px;
+                    line-height: 1.6;
+                    color: #555;
+                  }
+              
+                  /* Responsive adjustments */
+                  @media (max-width: 600px) {
+                    .why-choose-us {
+                      flex-direction: column; /* stack vertically on small screens */
+                      text-align: center;
+                    }
+              
+                    .why-choose-us img {
+                      width: 100%; /* full width on small screens */
+                      max-width: 300px;
+                    }
+                  }
+                </style>
+              </head>
+              <body>
+              
+                <section class="why-choose-us">
+                  <img src="" width:100px; height:100px;>
+                  <div class="text-content">
+                    <h2>Why Choose Us</h2>
+                    <p>
+                      We provide exceptional services backed by years of experience, dedicated support, 
+                      and innovative solutions. Our goal is to deliver exceptional value and ensure 
+                      complete satisfaction to all our clients.
+                    </p>
+                  </div>
+                </section>
+              
+              </body>
+              </html>
+              Key Points:
+              Flexbox Layout: display: flex is used on the container to ensure horizontal arrangement of image and text.
+              Responsive Design: Uses @media queries to stack the content vertically on smaller screens for mobile-friendliness.
+              Gap and Alignment: gap: 20px manages spacing between image and text; align-items: center vertically centers the content.
+>
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+             </section>
+        </section>
+        
+        </body>
+        </html>
+        
+    </section>
+               
+        </div>
+    </section>
+    
+    </body>
+    </html>
+    
+</section>
+
+</body>
+</html>
+
+        
+    </section>
+</body>
+</html>
+
+    </section>
+
+    
+   </body>
+</div>
+</div>
+<section>
+    
+</section>
+</style>
+</head>
+</body>
+    
+    <section>
+        
+    </section>
+       
+                  
+<section>
+    
+</section>
+
+</body>
+</html>
+
+
+    
+    </body>
+    </html>
+    
+    
+   
+</body>
+</html>

@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin:0;
+}
+.test{
+    height:80vh;
+    align-items: center;
+    text-align: center;
+}
+
+.about{
+    height: 70vh;
+    height: 50px;
+    width:50px;
+    background-color: aliceblue;
+    display: flex;
+
+    
+
+}
+.icon{
+  border-radius: 50px;
+    
+}
+

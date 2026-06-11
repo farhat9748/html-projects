@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Web Designs</title>
+    <style>
+        /* Reset and Base Styles */    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">PixelCraft</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>We Build Digital Experiences</h1>
+        <p>Modern, responsive, and beautiful websites tailored perfectly to your business goals.</p>
+        <a href="#contact" class="cta-btn">Get Started</a>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="card">
+                <h3>UI/UX Design</h3>
+                <p>Creating intuitive layouts and user flows that delight your visitors.</p>
+            </div>
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>Clean, fast, and secure code built to modern web standards.</p>
+            </div>
+            <div class="card">
+                <h3>Branding</h3>
+                <p>Helping your business stand out with a cohesive digital identity.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Let's Work Together</h2>
+        <p style="margin-bottom: 30px;">Drop us a line and let's start planning your next big project.</p>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Background Image with Text</title>
+
+  <style>
+    .hero-section {
+      background-image: url('https://images.pexels.com/photos/28999499/pexels-photo-28999499.jpeg');
+      background-size: cover;
+      background-position: center;
+      height: 400px;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      color: white;
+      text-align: center;
+    }
+
+    .hero-text {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero-section">
+    <div class="hero-text">
+      <h1>Welcome to My Website</h1>
+      <p>This text is on top of the background image.</p>
+    </div>
+  </div>
+
+</body>
+</html>

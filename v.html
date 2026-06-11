@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="page.css">
+</head>
+<body>
+
+    <ul>
+        <li><a href="default.asp">Home</a></li>
+        <li><a href="news.asp">News</a></li>
+        <li><a href="contact.asp">Contact</a></li>
+        <li><a href="about.asp">About</a></li>
+    </ul>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to our website</h1>
+            <p>Please avail our services</p>
+            <button class="btn">Learn more</button>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="abt">
+            <h2>About us</h2>
+            <p>We give complete service in web design innovative adaptive and useful modified learning for today youth</p>
+            <div class="img">
+                <img src="https://www.newhorizons.com/Portals/2/EasyDNNnews/1081/freepik-export-202409300932014JTN.jpeg" alt="About Us">
+            </div>
+        </div>
+    </section>
+
+    <section class="service">
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAHP0KrHNbfdVLnztgTtDFkqFy4i26AHKAlg&s" alt="Web Design 1">
+            <h3>Web Design</h3>
+            <p>Welcome to the world of Ai</p>
+        </div>
+        
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPx7-L8aVmeMTJWJK1rG2PvMV0OyyJ3jxyZle2NamP9w&s" alt="Web Design 2">
+            <h3>Web Design</h3>
+            <p>Come to the world of designing</p>
+        </div>
+        
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7cnYJNfWXiHEIWLLefsHnfwLYRhMTaPUqUQ&s" alt="Web Design 3">
+            <h3>Web Design</h3>
+            <p>Come and feel the presence of ai in our life</p>
+        </div>
+        
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW5qn3Rq0CwAhqpaUdSurVulPbLCZJhJKU-A&s" alt="Web Design 4">
+            <h3>Web Design</h3>
+            <p>Innovative and automative world of ai</p>
+        </div>
+    </section>
+
+    <section id="why-choose-us">
+        <h2>Why Choose Us</h2>
+        <p>We deliver exceptional value through our core strengths and commitment to excellence.</p>
+    
+        <div class="features-container">
+            <div class="feature-card">
+                <h3>Experienced Team</h3>
+                <p>Our team consists of industry veterans with over a decade of hands-on experience solving complex problems.</p>
+            </div>
+    
+            <div class="feature-card">
+                <h3>24/7 Customer Support</h3>
+                <p>We are always here for you. Our dedicated support team is available around the clock to answer your questions.</p>
+            </div>
+    
+            <div class="feature-card">
+                <h3>Quality Guaranteed</h3>
+                <p>We adhere to strict quality control standards to ensure the final product meets and exceeds your expectations.</p>
+            </div>
+    
+            <div class="feature-card">
+                <h3>Affordable Pricing</h3>
+                <p>Get top-tier services without the premium price tag. We offer transparent, competitive, and flexible pricing plans.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-container">
+            
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p>Have questions or need assistance? Reach out to us, and our team will get back to you as soon as possible.</p>
+                
+                <div class="info-details">
+                    <div class="info-item">
+                        <strong>Our Address</strong>
+                        <p>123 Business Avenue, Suite 400<br>Tech Park, Sector 5<br>New Delhi, India - 110001</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Email Us</strong>
+                        <p>support@company.com</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Call Us</strong>
+                        <p>+91 98765 43210</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-container">
+                <h2>Contact Us</h2>
+                <form action="/submit-form-endpoint" method="POST">
+                    
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john.doe@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pan">PAN Number</label>
+                        <input type="text" id="pan" name="pan" placeholder="ABCDE1234F" pattern="[A-Z]{5}[0-9]{4}[A-Z]{1}" title="PAN should be 10 characters long (e.g., ABCDE1234F)" required style="text-transform: uppercase;">
+                        <div class="note" style="font-size: 11px; color: #888; margin-top: 2px;">Format: 5 Letters, 4 Digits, 1 Letter (e.g., ABCDE1234F)</div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit</button>
+                    
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
